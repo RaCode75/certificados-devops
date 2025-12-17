@@ -1,0 +1,32 @@
+📜 CERTIFICADOS
+
+- js_Algorithms_and_Data_Structures.png
+- certBig_Data.pdf
+- certPython.pdf
+- certificadorabreu.pdf
+- IIA-_Certificacin.pdf
+- english1.pdf
+- argentina_programa_2022.pdf
+- diploma-react-2019.pdf
+- diploma-react-ejs.pdf
+- diploma-javascript-profesional.pdf
+- diploma-scopeyclosures.pdf
+- diploma-entorno-linux.pdf
+- diploma-backend-js.pdf
+- diploma-fundamentos-node.pdf
+- diploma-prework-windows.pdf
+- diploma-basico-javascript.pdf
+- diploma-asincronismo-js.pdf
+- diploma-ecmascript-6.pdf
+- diploma-fundamentos-diseno.pdf
+- diploma-fundamentos-javascript-2018.pdf
+- diploma-prework-2019.pdf
+- diploma-ingles-principiantes.pdf
+- diploma-estrategias-ingles.pdf
+- Mongo M001 - Course Completion Confirmation.pdf
+- Professional_FrontEnd_utn.pdf
+- JavascriptAvanzado-utn.pdf
+- Bootstrap.pdf
+- CertificadoJavascript_utn.pdf
+- CertificadoJavascript_utn.pdf
+- certhtmlycss_utn.pdf
